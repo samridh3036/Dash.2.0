@@ -1,0 +1,5 @@
+{
+  "name": "LLM Metrics Dashboard",
+  "description": "A dashboard for displaying LLM Metrics for a particular brand to clients.",
+  "requestFramePermissions": []
+}
